@@ -8,31 +8,39 @@ Before you can summon any Lord, you need a **Lord's Horn**. Craft it at a **Work
 - Trophy of a Deer ×1
 - Bronze ×1
 
-The Horn is reusable in the sense that you can craft more, but each summoning attempt consumes one Horn — so keep the ingredients handy if you plan on hunting more than one Lord.
+Each summoning attempt consumes one Horn, so keep the ingredients handy if you plan on hunting more than one Lord. (Server admins can change this recipe — see [Server Settings](Server-Settings).)
+
+The Horn's tooltip tracks your progress: it tells you which Lord your current biome answers to and how many kills you still owe.
 
 ## Proving yourself
 
-Each Lord only answers the Horn once you've hunted enough of its biome's creatures. The exact number varies by Lord — generally lower-tier biomes ask for more kills of common creatures, while harder biomes ask for fewer kills of tougher ones. If you haven't hunted enough yet, the Horn will tell you that you're "not yet a proven hunter here."
+Each Lord only answers the Horn once you've hunted enough of its biome's creatures. If you haven't, the Horn tells you you're *"not yet a proven hunter here"* along with your current count.
+
+| Lord | Biome | Kills needed | What counts |
+|---|---|---|---|
+| Neck Lord | Meadows | 20 | Necks |
+| Greydwarf Shaman Lord | Black Forest | 30 | Greydwarves, Elites, Shamans |
+| Draugr Elite Lord | Swamp | 25 | Draugr, Draugr Elites, Draugr Archers |
+| Fenring Lord | Mountain | 20 | Wolves, Fenrings, Fenring Cultists |
+| Lox Lord | Plains | 10 | Lox |
+| Seeker Lord | Mistlands | 20 | Seekers, Seeker Brutes, Seeker Brood |
+| Fallen Valkyrie Lord | Ashlands | 25 | Charred melee warriors, archers, mages |
+
+Counts are tracked per Lord and reset once you defeat that Lord — so hunting it a second time means proving yourself again.
+
+Admins can retune every one of these numbers; see [Server Settings](Server-Settings).
 
 ## The summoning ritual
 
 To call a Lord:
 
-1. Be in the **correct biome** for that Lord. The Horn will refuse to sound if you're in the wrong biome ("No Lord rules this land").
-2. Wait for **night**. Lords only answer the Horn after dark — by day, the Horn "lies silent under the sun."
-3. Use the Horn. If everything checks out, the world shifts — the weather turns and ominous music rises — and the Lord appears nearby.
+1. Be in the **correct biome** for that Lord. The Horn refuses to sound anywhere else — *"No Lord rules this land."*
+2. Wait for **night**. Lords only answer after dark; by day the Horn *"lies silent under the sun."*
+3. Use the Horn. If everything checks out, the world shifts — the weather turns, ominous music rises — and the Lord appears nearby.
+
+The summon starts a proper **world event**, with a boss health bar. Killing the Lord ends the event.
 
 ## The seven Lords
-
-| Lord | Biome |
-|---|---|
-| Neck Lord | Meadows |
-| Greydwarf Shaman Lord | Black Forest |
-| Draugr Elite Lord | Swamp |
-| Fenring Lord | Mountain |
-| Lox Lord | Plains |
-| Seeker Lord | Mistlands |
-| Fallen Valkyrie Lord | Ashlands |
 
 ### Neck Lord — Meadows
 *"The marshes ripple… something ancient stirs."*
@@ -44,7 +52,7 @@ Hunting any kind of Greydwarf — regular, Elite, or Shaman — counts toward su
 
 ### Draugr Elite Lord — Swamp
 *"A miasma rises from the bog… the dead king walks."*
-Any flavor of Draugr (including ranged) counts toward the requirement.
+Any flavour of Draugr, including the ranged ones, counts toward the requirement.
 
 ### Fenring Lord — Mountain
 *"The mountain howls… the pack stirs."*
@@ -64,4 +72,8 @@ Charred melee, archer, and mage warriors all count toward the requirement for th
 
 ## After the fight
 
-Win, and a victory message marks the Lord's fall, the Lord drops its unique **trophy**, and you're granted its **Forsaken Power** automatically. Bring the trophy home — see [Blessings](Blessings) for what to do with it next.
+Win, and a victory message marks the Lord's fall. The Lord drops its unique **trophy** plus a spread of that biome's resources, and you're granted its **Forsaken Power** automatically — no further steps.
+
+Everyone who takes part gets their own copy of the trophy, so a group hunt doesn't leave anyone short.
+
+Bring the trophy home — see [Blessings](Blessings) for what to do with it next, and [The Seven Lords](The-Seven-Lords) for what each fight actually involves.

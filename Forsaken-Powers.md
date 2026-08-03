@@ -1,28 +1,68 @@
 # Forsaken Powers
 
-Defeating a Lord grants you its **Forsaken Power** automatically — no extra steps needed. From then on you can equip and activate it just like a vanilla Forsaken Power, and it follows the same rules: most last **10 minutes** once activated, with a **20-minute cooldown** before you can use it again.
+Defeating a Lord grants you its **Forsaken Power** automatically — no trophy, no altar, no extra steps. From then on you can equip and activate it just like a vanilla Forsaken Power.
+
+## Two kinds of power
+
+Not all seven behave the same way:
+
+- **Sustained powers** run for **10 minutes** once activated, then go on a **20-minute cooldown**. Tide's Grace, Plague Bearer, Howl of the Pack, Bull Rush, and Hive Sight all work this way.
+- **Burst powers** fire once, immediately, and are done — the whole payload lands the instant you press the key. **Rootward** and **Valkyrie's Rally** are burst powers. They still take the full 20-minute cooldown, so save them for the moment you actually need them.
+
+Either way the cooldown is the real gate. As with vanilla, you can only have one Forsaken Power equipped at a time.
 
 ## The seven Forsaken Powers
 
 ### Tide's Grace — Neck Lord
-The Neck Lord's mastery of water flows through you. While swimming, your stamina is restored instead of drained. While **Wet**, all of your melee attacks deal extra damage — and the Wet status can no longer harm you.
+*Sustained, 10 minutes.*
 
-### Forest's Embrace — Greydwarf Shaman Lord
-The trees themselves shelter you. Standing by any mature tree counts as shelter. Sit beside a tree with no monsters nearby to heal — the older the tree, the stronger the gift, from a gentle trickle near a Beech up to a strong mend near Yggdrasil roots or a Charred tree. Stay seated long enough and the forest grants you a Rested buff, with older trees stretching that buff even longer.
+The Neck Lord's mastery of water flows through you. While swimming, your stamina is **restored** instead of drained. While **Wet**, all of your melee attacks deal **+50%** damage — and the Wet status can no longer harm you (you still count as Wet for the bonus, but take none of its penalties).
+
+### Rootward — Greydwarf Shaman Lord
+*Burst.*
+
+The grove rises to your defence. On activation you are healed for **100 HP**, and a grasping TentaRoot erupts on each of your closest enemies — **up to 5** of them, within 40 m. If fewer than five hostiles are in range, only that many roots answer.
+
+The roots fight on **your** side and can never harm you or your tamed companions. They retract once their work is done.
+
+> New in 0.6.3. Rootward replaced the old *Forest's Embrace* Forsaken Power, whose tree-rest effect moved into the [Forest's Embrace blessing](Blessings). If you were carrying the old power on an existing character, it upgraded to Rootward automatically the next time you spawned in.
 
 ### Plague Bearer — Draugr Elite Lord
-Poison cannot touch you. Your poison attacks burn fiercer, and you recover health faster than usual while the power is active.
+*Sustained, 10 minutes.*
+
+Poison cannot touch you — full immunity. Your outgoing poison damage rises by **75%**, and your health regenerates **50%** faster while the power is active.
 
 ### Howl of the Pack — Fenring Lord
-The pack answers your call. On activation, every tamed creature near you is fully healed, and a ghostly Phantom Wolf fights at your side for a time. Any tamed wolf near you deals much more damage for the next several minutes.
+*Sustained, 10 minutes.*
 
-If you have the **Pack Whisperer** Blessing active when you call the pack, the bond runs deeper: your wolves take far less damage, the Phantom Wolf sticks around longer and becomes untouchable, and a higher Blood Magic skill summons more than one Phantom Wolf.
+The pack answers your call. On activation every tamed creature within 30 m is fully healed and marked with the pack's ember light, and a ghostly violet **Phantom Wolf** fights at your side for 60 seconds. Any tamed wolf within 30 m deals **+100%** damage for the next 10 minutes.
+
+**Synergy with the Pack Whisperer blessing** — if that blessing is active when you press the key, the bond runs deeper:
+
+- Tamed wolves take **−85%** damage instead of −50%.
+- The Phantom Wolf endures for **2 minutes** and **ignores all incoming damage**.
+- Your Blood Magic skill swells the pack: **50+** summons two Phantom Wolves, **100** summons three.
+
+Phantom Wolves are companions, not pets — they can't be commanded, they never breed, and they're never saved to your world. They vanish when their time runs out, or when you log off.
 
 ### Bull Rush — Lox Lord
-Unstoppable. You cannot be staggered, your attacks cost much less stamina, and your adrenaline (if you're using a trinket) surges with every strike.
+*Sustained, 10 minutes.*
+
+Unstoppable. You **cannot be staggered**, your attacks cost **50% less stamina**, and your Adrenaline (if you're wearing a trinket) surges **twice as fast** with every strike.
 
 ### Hive Sight — Seeker Lord
-The hive shows you its prey. For the duration, every hostile creature nearby is marked on your minimap and gives off a faint glow — visible even through stone walls and mist.
+*Sustained, 10 minutes.*
+
+The hive shows you its prey. Every hostile creature within **80 m** is pinned on your minimap — refreshed constantly, and cleared as things die or wander off — and given a faint glow visible **through stone walls and Mistlands fog**.
 
 ### Valkyrie's Rally — Fallen Valkyrie Lord
-The fallen Valkyrie answers your call to arms. Unlike the other powers, this one fires once and then needs its full cooldown before you can call on it again — but it hits hard: every player near you (including yourself) is instantly restored to full Health, Stamina, and Eitr, has Adrenaline maxed out if wearing a trinket, gets wrapped in a powerful shield bubble, and receives a long-lasting Rested buff. A perfect power to pop before — or in the middle of — a tough fight with friends.
+*Burst.*
+
+The fallen Valkyrie answers your call to arms. Every player within **20 m** of you — including yourself — is instantly:
+
+- Restored to full **Health, Stamina, and Eitr**
+- Given maximum **Adrenaline**, if wearing a trinket
+- Wrapped in a **max-strength shield bubble** (any existing shield is refreshed to full)
+- Given a **20-minute Rested** buff
+
+It works correctly in multiplayer — every nearby player is restored on their own machine, not just the caster. A perfect power to pop before, or in the middle of, a hard fight with friends.

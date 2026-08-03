@@ -1,0 +1,49 @@
+# Changelog
+
+Player-facing summary of what's changed in each release.
+
+## 0.6.5
+
+Quality-of-life and balance.
+
+- **The chest/storage window can now be dragged anywhere on screen.** Click and hold anywhere on the window that isn't an item slot and move it wherever you like; the position is saved and restored across sessions. See [Mod Compatibility](Mod-Compatibility).
+- **New settings for the storage window position.** `UI.StorageUiOffsetColumns` and `UI.StorageUiOffsetRows` place the window numerically, in inventory cells, so it looks the same at any UI scale. The default now puts it two rows below the player inventory, clear of Featherweight's extra rows. Both are **local to each player** — a server never overwrites them.
+- **Removed the automatic ComfyQuickSlots detection for chest window placement.** The window used to be shifted automatically depending on which inventory mods you had. It's now positioned purely by your own setting or your own drag, and behaves the same regardless of your modlist. ComfyQuickSlots is fully compatible in every other respect.
+- **Forest's Embrace grants Rested faster.** The time you need to stay seated beside a mature tree dropped from **60 seconds to 30**. See [Blessings](Blessings).
+
+## 0.6.4
+
+Config addition.
+
+- **The Lord's Horn recipe is now admin-configurable.** A new `LordsHorn.Recipe` setting lets admins change what the Horn costs at the Workbench (default `NeckTail:5,TrophyDeer:1,Bronze:1`), using the same format as the Hall of the Lords recipe. Takes effect on restart.
+
+## 0.6.3
+
+Greydwarf Shaman Lord rework — blessing and Forsaken Power.
+
+- **Blessing renamed to Forest's Embrace.** The old *Quick Sprout* blessing (faster crop growth) now also carries the tree-rest effect: sit beside a mature tree with no monsters nearby to heal over time and earn an extended Rested buff, scaled by the tree's age. Both halves are active together.
+- **New Forsaken Power: Rootward.** Replaces the old Forest's Embrace power. On activation it heals you for 100 HP and erupts a protective TentaRoot on each of your closest enemies — up to 5. The roots fight on your side and can never harm you. Characters carrying the old power were upgraded automatically.
+
+## 0.6.2
+
+Compatibility fix.
+
+- **Fixed a stretched inventory panel with Shudnal ExtraSlots or AzuExtendedPlayerInventory.** Both mods grow the player inventory themselves. BiomeLords now detects either one and stops adding its own Featherweight rows, which previously left a large empty area below your slots. Featherweight's raised carry-weight cap still works — only the extra-row half is disabled. ComfyQuickSlots is unaffected and remains fully compatible.
+
+## 0.6.1
+
+Compatibility fix.
+
+- **Fixed a crash and item-loss bug with ComfyQuickSlots.** Featherweight's extra rows now account for ComfyQuickSlots' 5-row layout: no more crash when opening the inventory, equipped armor is no longer swept into a crate when switching blessings, and extra-row items survive logout.
+
+## 0.6.0
+
+Initial public release.
+
+- **Seven Biome Lords**, one per biome from Meadows through Ashlands, each with its own look, attacks, and personality.
+- **Lord's Horn** — a craftable relic that summons the Lord matching your current biome, once you've hunted enough of that biome's creatures and night has fallen.
+- **Lord's Pedestal** — mount a Lord's trophy to draw its Blessing. Place several together to build your own Hall of the Lords.
+- **Seven Blessings** — better fishing luck, faster crops and forest rest, extra ore, a hardier and faster-breeding wolf pack, longer food buffs, bonus refining output, and a much higher carry limit.
+- **Seven Forsaken Powers** — earned automatically by landing the killing blow on a Lord.
+- **Difficulty that follows you** — Lords scale up as you defeat more Lords, so they stay a real challenge for veterans without overwhelming newer players.
+- **No new art assets** — every Lord, item, and effect is built entirely from Valheim's own creatures and visuals.
