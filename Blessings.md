@@ -66,7 +66,7 @@ A Smelter, Blast Furnace, Spinning Wheel, or Eitr Refinery within **30 m** of yo
 Her wings bear your burdens, in two ways:
 
 - **A far higher carry limit with no penalty.** Below **1000 weight** you suffer nothing at all — you walk, run, dodge, auto-pickup, and regenerate stamina exactly as if unburdened, with no encumbered animation. Only at the cap does the normal encumbered state kick in. The weight readout in your inventory still shows your **base** capacity (e.g. 300, or 450 with Megingjord), not the raised cap.
-- **Two extra inventory rows** (16 extra slots). They use the same slot art as the rest of your grid and the inventory window stretches to frame them.
+- **Two extra inventory rows** (16 extra slots). They behave exactly like your normal rows — auto-pickup, manual pickup, crafting output and a container's "take all" will all fill them once your base slots are full. They use the same slot art as the rest of your grid, and the inventory window stretches to frame them.
 
 Your extra rows are restored every time you log in. **Switch to a different Blessing** and anything left in them spills into one or more **cargo crates** dropped at your feet — the same crate a broken cart leaves behind — so nothing is ever lost. If you die, your tombstone grows to hold the full expanded inventory.
 
