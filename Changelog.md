@@ -2,6 +2,12 @@
 
 Player-facing summary of what's changed in each release.
 
+## 0.6.7
+
+Bug fix.
+
+- **Fixed Featherweight's extra rows still not accepting picked-up items when ComfyQuickSlots is installed.** ComfyQuickSlots replaces Valheim's "find me a free slot" routine with its own, and that routine only ever looks at the first five rows — so with ComfyQuickSlots loaded the Featherweight rows showed up, counted toward your free space, and took hand-dragged items, but auto-pickup, manual pickup and crafting output all reported "inventory full" the moment the rows above them filled. The extra rows are now offered to that routine as well, so every pickup path uses them. Unequipping armour with a full base grid no longer risks stranding the piece either. Installs without ComfyQuickSlots were unaffected and are unchanged. See [Blessings](Blessings) and [Mod Compatibility](Mod-Compatibility).
+
 ## 0.6.6
 
 Bug fix.

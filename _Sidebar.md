@@ -1,5 +1,5 @@
 **BiomeLords Wiki**
-*for mod version 0.6.6*
+*for mod version 0.6.7*
 
 - [Home](Home)
 - [Finding the Lords](Finding-the-Lords)

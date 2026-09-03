@@ -33,6 +33,7 @@ Everything works normally:
 - Your equipped armor is never swept into a crate when you switch blessings.
 - Featherweight items in the extra rows survive logging out and back in.
 - The inventory backdrop stretches to cover the ComfyQuickSlots row **and** your Featherweight rows.
+- Auto-pickup, manual pickup and crafting output all fill the Featherweight rows. *(Fixed in 0.6.7 — before that, ComfyQuickSlots' own slot-finder stopped at its own row and everything but hand-dragging reported "inventory full".)*
 
 If you install both, make sure ComfyQuickSlots loads first. BiomeLords declares this automatically, so in practice you don't need to do anything.
 
