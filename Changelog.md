@@ -2,6 +2,12 @@
 
 Player-facing summary of what's changed in each release.
 
+## 0.6.8
+
+Bug fix.
+
+- **The Neck Lord no longer runs from fire.** It inherited the ordinary Neck's fear of flame, so a torch, campfire or firepit would send it fleeing and make it forget who it was fighting — you could hold a boss off with a torch. The Lord now ignores fire entirely and will walk straight through a lit base to reach you. It takes fire damage the same as before; only the panic is gone. See [The Seven Lords](The-Seven-Lords).
+
 ## 0.6.7
 
 Bug fix.

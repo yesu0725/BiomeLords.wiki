@@ -17,6 +17,8 @@ A crimson Neck at 1.6× size. **500 base health.**
 | **Block Phase** | Below 50% health | If you're within 6 m and swinging, it raises a block for 2.5 s — a guard-stone flash marks it. Back off or bait it out. |
 | **Frenzy** | Below 30% health | 1.5× speed, bright red, red-lightning aura. Water Blob becomes a **triple spread**. |
 
+**Unafraid of fire.** An ordinary Neck runs from torches and campfires; the Lord does not. It will walk straight through a lit base to reach you, and waving a torch won't make it break off. It still *takes* fire damage as normal. *(Fixed in 0.6.8 — before that it inherited the Neck's panic and could be held off with a torch.)*
+
 **Drops:** Trophy of the Neck Lord, Copper ×3–5
 
 ---
