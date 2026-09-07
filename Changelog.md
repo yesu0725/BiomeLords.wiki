@@ -2,6 +2,13 @@
 
 Player-facing summary of what's changed in each release.
 
+## 0.6.9
+
+Neck Lord tuning.
+
+- **The Necks the Neck Lord summons are no longer afraid of fire either.** 0.6.8 freed the Lord itself; its Tide Caller summons were still ordinary Necks and would still scatter from a torch or campfire, which made a lit arena trivial to hold. They now hold their ground the way the Lord does. Necks elsewhere in the world are unchanged — only the ones the Lord calls up.
+- **Summoned Necks arrive already hunting you.** They used to spawn idle and drift until they happened to notice a player. They now spawn alert and lock straight onto whoever the Lord is fighting, and they'll keep coming rather than losing interest when you break line of sight. See [The Seven Lords](The-Seven-Lords).
+
 ## 0.6.8
 
 Bug fix.
