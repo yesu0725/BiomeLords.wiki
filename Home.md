@@ -2,7 +2,7 @@
 
 Welcome, hunter. Every biome in Valheim hides a **Lord** — a towering, named version of one of that biome's creatures. This wiki is your guide to finding them, fighting them, and claiming what they leave behind.
 
-*This wiki covers mod version **0.6.9**. See the [Changelog](Changelog) for what's changed recently.*
+*This wiki covers mod version **0.6.10**. See the [Changelog](Changelog) for what's changed recently.*
 
 ## Start here
 

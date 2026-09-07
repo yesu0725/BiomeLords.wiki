@@ -2,6 +2,14 @@
 
 Player-facing summary of what's changed in each release.
 
+## 0.6.10
+
+Multiplayer fix.
+
+- **The Neck Lord's summons keep their behaviour in multiplayer.** In 0.6.9 the summons were ordinary Necks adjusted the moment they spawned, and those adjustments only existed on the machine that spawned them — so when a summon's ownership passed to another player mid-fight (which happens routinely as people move around), it quietly reverted to fleeing fire. The Lord now summons a proper creature of its own that carries both traits itself, so they hold no matter who ends up in charge of it, and they survive a zone reload or a relog. It still looks and behaves exactly like a Neck otherwise, and killing one gives no Lord credit. See [The Seven Lords](The-Seven-Lords).
+
+**Everyone on a server should update together.** This release adds a new creature, and a player still on 0.6.9 will not be able to see the Lord's summons.
+
 ## 0.6.9
 
 Neck Lord tuning.

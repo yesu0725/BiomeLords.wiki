@@ -12,7 +12,7 @@ A crimson Neck at 1.6× size. **500 base health.**
 
 | Ability | When | What happens |
 |---|---|---|
-| **Tide Caller** | Every 45 s | Summons up to 2 Necks (max 3 nearby). 15 s grace after it spawns. They arrive **already hunting you** — alert on arrival, locked onto whoever the Lord is fighting, and they won't lose interest when you break line of sight. Like the Lord, they ignore fire. |
+| **Tide Caller** | Every 45 s | Summons up to 2 Necks (max 3 nearby). 15 s grace after it spawns. They arrive **already hunting you** — alert on arrival, locked onto whoever the Lord is fighting, and they won't lose interest when you break line of sight. Like the Lord, they ignore fire — and they keep that in multiplayer no matter which player's machine ends up running them. |
 | **Water Blob** | Every 12 s, at 5–18 m | Pauses a full second to telegraph, then lobs a water projectile at you. |
 | **Block Phase** | Below 50% health | If you're within 6 m and swinging, it raises a block for 2.5 s — a guard-stone flash marks it. Back off or bait it out. |
 | **Frenzy** | Below 30% health | 1.5× speed, bright red, red-lightning aura. Water Blob becomes a **triple spread**. |
