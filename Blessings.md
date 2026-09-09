@@ -73,3 +73,5 @@ Your extra rows are restored every time you log in. **Switch to a different Bles
 > Featherweight no longer grants movement speed or fall-damage immunity. Those were removed when it was reworked into a pure hauling blessing.
 
 > If you run **Shudnal ExtraSlots** or **AzuExtendedPlayerInventory**, the extra-rows half is disabled automatically and only the carry-weight half applies. See [Mod Compatibility](Mod-Compatibility).
+
+> **ComfyQuickSlots users:** update to **0.6.7 or later**. Before that, ComfyQuickSlots' own slot-finding only looked at the first five rows, so the Featherweight rows appeared and took hand-dragged items but auto-pickup, manual pickup and crafting output still said "inventory full". Featherweight's rows stack above the ComfyQuickSlots armor/quickslot row and now fill normally.
