@@ -23,6 +23,24 @@ Both are measured in inventory cells rather than pixels, so a given setting look
 
 > **Changed in 0.6.5.** BiomeLords used to detect ComfyQuickSlots and shift the chest window automatically to work around it. That detection is gone — the window is now positioned purely by your own setting, and dragging works the same way regardless of what else you have installed.
 
+> **Fixed in 0.6.12.** Before this the window could only be dragged around the upper part of the screen — pull it lower and it crept back up under your cursor. It now goes wherever you drop it, and is only nudged back if you genuinely leave it hanging off the edge.
+
+## Lost Scrolls II — shares the chest window
+
+**Lost Scrolls II** shows its companion inventory in the **same window** BiomeLords lets you drag, and it has its own drag-to-move for that window. To stop the two from fighting over it, Lost Scrolls **hands the window over to BiomeLords whenever BiomeLords is installed** — its own positioning switches itself off and logs `container-panel positioning: OFF (… BiomeLords=True)`.
+
+What that means for you:
+
+- With both mods installed, the chest window **and** the companion inventory are positioned by BiomeLords' `StorageUiOffsetColumns` / `StorageUiOffsetRows` settings and by dragging, exactly as described above. Lost Scrolls' own `ContainerPanelOffset` setting is ignored.
+- If the companion inventory ever misbehaves when dragged, the fix is on the BiomeLords side (0.6.12 was exactly that).
+- Remove BiomeLords and Lost Scrolls takes the window back with its own settings.
+
+## Valheim 1.0 and Jotunn
+
+BiomeLords **0.6.11 or newer** is required on Valheim 1.0; older builds load but most of their hooks silently switch off and the log fills with errors every respawn.
+
+Jotunn 2.29.2 — the version BiomeLords currently depends on — cannot register console commands on Valheim 1.0. You'll see `No suitable constructor for Terminal.ConsoleCommand found` a few times at startup, and BiomeLords' admin commands (`biomelords_intrinsic`, `biomelords_tame_time` and friends) won't exist. This is a Jotunn limitation that affects every mod using it; nothing else in BiomeLords is affected. Update Jotunn as soon as a 1.0-compatible release is available.
+
 ## ComfyQuickSlots — fully compatible
 
 [ComfyQuickSlots](https://github.com/ComfyMods/ComfyQuickSlots) adds one fixed row to the player inventory for armor and quickslots. BiomeLords recognises that row, treats it as part of your baseline, and stacks Featherweight's extra rows **above** it.

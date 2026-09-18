@@ -2,6 +2,21 @@
 
 Player-facing summary of what's changed in each release.
 
+## 0.6.12
+
+Bug fix.
+
+- **The chest/storage window can be dragged to the bottom of the screen again.** It could only be moved around the upper part of the screen — drag it lower and it crept back up as you dragged. The window was being kept inside the wrong rectangle, and it was re-checked on every frame of the drag, so it was pushed back faster than you could pull it down. It is now checked against the actual screen, and only once you let go, so the window goes where you put it and only gets nudged if you genuinely drop it off the edge. If you run Lost Scrolls II as well, this is the same window its companion inventory uses — BiomeLords owns that window's position when both mods are installed, so this fixes the companion inventory too. See [Mod Compatibility](Mod-Compatibility).
+
+## 0.6.11
+
+Valheim 1.0 compatibility.
+
+- **The mod works again on Valheim 1.0.** The 1.0 update changed a number of the game's own methods that BiomeLords hooks into, and the mod was still built against the pre-1.0 game. Four of its hooks could no longer find what they were attaching to and switched themselves off, and several others threw errors every frame — the pedestal ceremony and blessing hover text, the Lord's Horn tooltip, the Featherweight extra rows for crafting output, and the Forsaken Power on-screen messages all stopped working, with errors spamming the log on every respawn. All of it is rebuilt against 1.0 and working again.
+- **Lord's Pedestals read their mounted trophy correctly again.** 1.0 changed item stands to store the mounted item as an id rather than a name, which broke the pedestal's trophy lookup — blessings, charge counts and the mount ceremony all keyed off it. Existing pedestals with trophies already mounted are unaffected and pick up where they left off.
+
+**Update Jotunn as well.** Jotunn 2.29.2 cannot register console commands on Valheim 1.0 — that is a Jotunn limitation, not a BiomeLords one, and it affects every mod that uses it. Until Jotunn ships a 1.0-compatible release, BiomeLords' admin console commands are unavailable. Everything else in the mod works. See [Mod Compatibility](Mod-Compatibility).
+
 ## 0.6.10
 
 Multiplayer fix.
