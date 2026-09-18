@@ -39,7 +39,9 @@ What that means for you:
 
 BiomeLords **0.6.11 or newer** is required on Valheim 1.0; older builds load but most of their hooks silently switch off and the log fills with errors every respawn.
 
-Jotunn 2.29.2 — the version BiomeLords currently depends on — cannot register console commands on Valheim 1.0. You'll see `No suitable constructor for Terminal.ConsoleCommand found` a few times at startup, and BiomeLords' admin commands (`biomelords_intrinsic`, `biomelords_tame_time` and friends) won't exist. This is a Jotunn limitation that affects every mod using it; nothing else in BiomeLords is affected. Update Jotunn as soon as a 1.0-compatible release is available.
+BiomeLords **0.6.12 or newer requires Jotunn 2.30.1 or newer** — Jotunn 2.30 is the release that was updated for Valheim 1.0. Thunderstore installs it automatically as a dependency; if you manage mods by hand, update Jotunn alongside BiomeLords.
+
+If you're still on Jotunn 2.29.x with Valheim 1.0, you'll see `No suitable constructor for Terminal.ConsoleCommand found` a few times at startup and BiomeLords' admin commands (`biomelords_intrinsic`, `biomelords_tame_time` and friends) won't exist. That's a Jotunn limitation affecting every mod that uses it — nothing else in BiomeLords is affected — and updating Jotunn fixes it.
 
 ## ComfyQuickSlots — fully compatible
 
