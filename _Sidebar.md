@@ -1,9 +1,9 @@
 **BiomeLords Wiki**
-*for mod version 0.6.10*
+*for mod version 0.6.13*
 
 - [Home](Home)
 - [Finding the Lords](Finding-the-Lords)
-- [The Seven Lords](The-Seven-Lords)
+- [The Lords](The-Seven-Lords)
 - [Blessings](Blessings)
 - [Forsaken Powers](Forsaken-Powers)
 - [How Difficulty Scales](How-Difficulty-Scales)

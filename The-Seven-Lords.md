@@ -1,4 +1,4 @@
-# The Seven Lords
+# The Lords
 
 What each Lord actually does when you fight it. Health values shown are the **base** figures for a Lord met at its own tier — they climb if you've already beaten a higher-tier Lord, and so does its damage. See [How Difficulty Scales](How-Difficulty-Scales).
 
@@ -131,3 +131,19 @@ A radiant white-gold Fallen Valkyrie at 1.3× size. **25,000 base health.** The 
 **Tactics:** Dive Bomb aims at your position *when it starts*, so keep moving and it lands where you were. Soul Harvest is the real danger — it heals her for everything it drains and it tethers every player in range at once, so **spread out past 10 m the moment she holds station in the air.** If she drains enough to climb back above 50% health, Soul Harvest disarms itself until she's wounded below 30% again — so letting her heal buys you a reprieve, but it also undoes your work.
 
 **Drops:** Trophy of the Fallen Valkyrie Lord, Flametal ×2–4, Coal ×10–20, Charred Bone ×3–6, Sulfur Stone ×4–8
+
+---
+
+## Gammeltroll Lord — Deep North
+
+*Requires Valheim 1.0.* A glacial blue-white Gammeltroll at 1.3× size. **47,000 base health** — Kall Fimbulbringer's three forms put together — and the frost troll's own 220-damage swing with its absurd 15 m reach. Immune to fire, resistant to frost, and — this matters — **weak to pickaxes**.
+
+| Ability | When | What happens |
+|---|---|---|
+| **Petrify** | The first time it drops below 75%, 50% and 25% | Turns to stone for **8 s**: stops dead, frozen mid-pose, grey as rock. Everything you hit it with does **10% damage** — except **pickaxe damage, which lands in full** (and still gets the troll's ×1.5 weakness). It cannot be pushed or staggered while stone. |
+| **Shatter** | When the stone breaks | A frost burst: everyone within **14 m** takes **90 frost damage** and is hurled back. The rotten flesh underneath sloughs off as **two Tiny Pulp** (at most four around at once). |
+| **Fimbul Fury** | After the third shatter (below 25%), permanent | 1.3× speed, attacks 40% more often, aura blazes blue-white. |
+
+**Tactics:** the shells are where the fight is decided. Swap to your **pickaxe** the moment it turns grey — eight seconds of full-damage pick swings on a stationary target is a huge window, and swords are wasting your stamina. Back off just before the eight seconds run out; the shatter hits hard and the Deep North's cliffs and drifts make the knockback dangerous. Between shells, respect the 15 m reach — its swing lands from much farther than you think. Bring fire resistance? No — bring *frost* resistance; its own attacks are blunt, but the shatter is frost.
+
+**Drops:** Trophy of the Gammeltroll Lord, Bjorn Hide ×4–6, Barka Branch ×2–4, Dead Pulp ×2–3, Frozen Fuel ×2–4

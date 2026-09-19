@@ -4,7 +4,7 @@ BiomeLords doesn't just add new fights — it also reaches back into Valheim's o
 
 ## Before you defeat any Lord
 
-Eikthyr, the Elder, Bonemass, Moder, Yagluth, the Seeker Queen, and the Fallen Valkyrie all fight exactly like vanilla Valheim. Nothing changes until you claim your first Lord kill.
+Eikthyr, the Elder, Bonemass, Moder, Yagluth, the Seeker Queen, the Fallen Valkyrie and Kall Fimbulbringer all fight exactly like vanilla Valheim. Nothing changes until you claim your first Lord kill.
 
 ## After you defeat a Lord
 
@@ -24,6 +24,7 @@ Each vanilla boss has a natural tier, matching the Lord that shares its biome:
 | Yagluth | 5 |
 | The Seeker Queen | 6 |
 | The Fallen Valkyrie | 7 |
+| Kall Fimbulbringer | 8 |
 
 This only ever scales a vanilla boss **upward**. If the boss's natural tier is already at or above your best Lord kill — fighting Yagluth when your best Lord is the Greydwarf Shaman Lord, say — nothing changes at all. Vanilla bosses are never made weaker than normal, and never made easier.
 

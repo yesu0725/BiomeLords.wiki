@@ -7,11 +7,11 @@ Welcome, hunter. Every biome in Valheim hides a **Lord** — a towering, named v
 ## Start here
 
 - **[Finding the Lords](Finding-the-Lords)** — where each Lord lives, what you need to do before you can summon one, and how the summoning ritual works.
-- **[The Seven Lords](The-Seven-Lords)** — what each Lord does in a fight: its abilities, its tells, and what it drops.
+- **[The Lords](The-Seven-Lords)** — what each Lord does in a fight: its abilities, its tells, and what it drops.
 - **[Blessings](Blessings)** — the permanent passive perks you draw from a Lord's trophy.
 - **[Forsaken Powers](Forsaken-Powers)** — the combat powers you earn by defeating a Lord.
 - **[How Difficulty Scales](How-Difficulty-Scales)** — why a Lord can feel different depending on how many Lords you've already beaten.
-- **[Effect on Vanilla Bosses](Effect-on-Vanilla-Bosses)** — what happens to Eikthyr, the Elder, Bonemass, Moder, Yagluth, the Seeker Queen, and the Fallen Valkyrie once you start hunting Lords.
+- **[Effect on Vanilla Bosses](Effect-on-Vanilla-Bosses)** — what happens to Eikthyr, the Elder, Bonemass, Moder, Yagluth, the Seeker Queen, the Fallen Valkyrie and Kall Fimbulbringer once you start hunting Lords.
 - **[Mod Compatibility](Mod-Compatibility)** — how BiomeLords behaves alongside popular inventory mods, and how to move the chest window.
 - **[Server Settings](Server-Settings)** — every config option, for admins.
 
@@ -23,7 +23,7 @@ Welcome, hunter. Every biome in Valheim hides a **Lord** — a towering, named v
 4. Fight the Lord. If you win, you get its trophy and its **Forsaken Power**.
 5. Build a **Lord's Pedestal**, mount the trophy, and draw its **Blessing**.
 
-There are seven Lords in total — one for each biome from the Meadows all the way out to the Ashlands.
+There are eight Lords in total — one for each biome from the Meadows all the way out to the Deep North (the Deep North Lord needs Valheim 1.0).
 
 ## Two rewards, two different sets of rules
 

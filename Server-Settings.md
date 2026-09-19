@@ -26,6 +26,7 @@ Most settings apply immediately. The two recipe settings need a restart, and are
 | `RefinersTouchChance` | `0.5` | Refiner's Touch: chance (0–1) of a bonus output when a nearby refiner finishes a job. |
 | `FallerValkyrieWeightCap` | `1000` | Featherweight: the raised carry-weight cap. Below this there's no encumbrance penalty at all. |
 | `FallerValkyrieExtraRows` | `2` | Featherweight: extra inventory rows while the blessing is active (8 slots each). Set `0` to disable the extra-rows half entirely. |
+| `FimbulHideSnowShedRadius` | `30` | Fimbul Hide: radius in metres within which your building pieces shed snow buildup (Deep North only). `0` turns shedding off; the deep-snow walking immunity stays. |
 
 > Raising `FallerValkyrieExtraRows` above `2` means the chest window's default position no longer clears the extra rows — players should raise `StorageUiOffsetRows` to match, or just drag the chest window down. See [Mod Compatibility](Mod-Compatibility).
 
@@ -37,6 +38,9 @@ Most settings apply immediately. The two recipe settings need a restart, and are
 |---|---|---|
 | `ValkyrieRallyRadius` | `20` | Valkyrie's Rally: radius in metres within which players are fully restored. |
 | `ValkyrieRallyRestedSeconds` | `1200` | Valkyrie's Rally: duration of the Rested buff granted, in seconds. `1200` = 20 minutes. |
+| `PetrifyDuration` | `6` | Petrify: seconds the stone skin lasts before it shatters. |
+| `PetrifyShatterRadius` | `8` | Petrify: radius in metres of the shatter burst. |
+| `PetrifyShatterDamage` | `80` | Petrify: frost damage dealt to every hostile inside the shatter radius. |
 
 ## Kill requirements
 
@@ -51,13 +55,15 @@ Section `KillRequirements`, one key per Lord — how many kills before the Horn 
 | `lox_lord` | `10` |
 | `seeker_lord` | `20` |
 | `faller_valkyrie_lord` | `25` |
+| `gammeltroll_lord` | `20` |
 
 ## Per-Lord difficulty
 
-Two sections, one key per Lord, both defaulting to `1.0`:
+Three sections, one key per Lord:
 
-- **`LordStats.HealthMultiplier`** — multiplier on that Lord's tier-scaled health. `2.0` = twice as tough, `0.5` = half.
-- **`LordStats.DamageMultiplier`** — multiplier on that Lord's resolved damage. Same scale.
+- **`LordStats.BaseHealth`** — that Lord's base health at its own tier, before the automatic tier scaling. Defaults to the health of the biome's vanilla boss (Neck Lord 500 … Gammeltroll Lord 47000). Set it to any number you like; `0` or below means "use the default".
+- **`LordStats.HealthMultiplier`** — multiplier on that Lord's tier-scaled health (default `1.0`). `2.0` = twice as tough, `0.5` = half.
+- **`LordStats.DamageMultiplier`** — multiplier on that Lord's resolved damage (default `1.0`). Same scale.
 
 These stack on top of the automatic tier scaling, so they're the right knob for tuning a specific Lord that feels off for your group without disturbing the progression curve.
 

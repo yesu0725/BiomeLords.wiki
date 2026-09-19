@@ -25,6 +25,7 @@ Each Lord only answers the Horn once you've hunted enough of its biome's creatur
 | Lox Lord | Plains | 10 | Lox |
 | Seeker Lord | Mistlands | 20 | Seekers, Seeker Brutes, Seeker Brood |
 | Fallen Valkyrie Lord | Ashlands | 25 | Charred melee warriors, archers, mages |
+| Gammeltroll Lord | Deep North | 20 | Gammeltrolls, Barka, Bjorn (needs Valheim 1.0) |
 
 Counts are tracked per Lord and reset once you defeat that Lord — so hunting it a second time means proving yourself again.
 
@@ -68,7 +69,11 @@ Seekers, Seeker Brutes, and Seeker Brood all count toward proving yourself.
 
 ### Fallen Valkyrie Lord — Ashlands
 *"The ashen sky tears open… a fallen Valkyrie descends."*
-Charred melee, archer, and mage warriors all count toward the requirement for this, the toughest Lord of all.
+Charred melee, archer, and mage warriors all count toward the requirement for this Lord.
+
+### Gammeltroll Lord — Deep North
+*"The drifts heave… an old stone wakes beneath the snow."*
+Gammeltrolls, Barka and Bjorn all count. This is the toughest Lord of all, and it needs Valheim 1.0 — on an older game version the Horn simply finds no Lord in the Deep North.
 
 ## After the fight
 
@@ -76,4 +81,4 @@ Win, and a victory message marks the Lord's fall. The Lord drops its unique **tr
 
 Everyone who takes part gets their own copy of the trophy, so a group hunt doesn't leave anyone short.
 
-Bring the trophy home — see [Blessings](Blessings) for what to do with it next, and [The Seven Lords](The-Seven-Lords) for what each fight actually involves.
+Bring the trophy home — see [Blessings](Blessings) for what to do with it next, and [The Lords](The-Seven-Lords) for what each fight actually involves.

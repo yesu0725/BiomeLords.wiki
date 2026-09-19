@@ -17,6 +17,7 @@ Each Lord sits on a tier matching its biome:
 | 5 | Lox Lord | Plains | 10,000 |
 | 6 | Seeker Lord | Mistlands | 12,500 |
 | 7 | Fallen Valkyrie Lord | Ashlands | 25,000 |
+| 8 | Gammeltroll Lord | Deep North | 47,000 |
 
 Whenever you summon a Lord, the game takes **the higher** of two numbers: that Lord's own tier, or the tier of the highest Lord you've already defeated. That result is what the fight is built from.
 

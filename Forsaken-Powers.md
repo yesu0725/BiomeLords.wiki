@@ -4,10 +4,10 @@ Defeating a Lord grants you its **Forsaken Power** automatically — no trophy, 
 
 ## Two kinds of power
 
-Not all seven behave the same way:
+Not all eight behave the same way:
 
 - **Sustained powers** run for **10 minutes** once activated, then go on a **20-minute cooldown**. Tide's Grace, Plague Bearer, Howl of the Pack, Bull Rush, and Hive Sight all work this way.
-- **Burst powers** fire once, immediately, and are done — the whole payload lands the instant you press the key. **Rootward** and **Valkyrie's Rally** are burst powers. They still take the full 20-minute cooldown, so save them for the moment you actually need them.
+- **Burst powers** fire once, immediately, and are done — the whole payload lands the instant you press the key. **Rootward**, **Valkyrie's Rally** and **Petrify** are burst powers. They still take the full 20-minute cooldown, so save them for the moment you actually need them.
 
 Either way the cooldown is the real gate. As with vanilla, you can only have one Forsaken Power equipped at a time.
 
@@ -66,3 +66,10 @@ The fallen Valkyrie answers your call to arms. Every player within **20 m** of y
 - Given a **20-minute Rested** buff
 
 It works correctly in multiplayer — every nearby player is restored on their own machine, not just the caster. A perfect power to pop before, or in the middle of, a hard fight with friends.
+
+### Petrify — Gammeltroll Lord
+*Burst — with a delay.*
+
+*Requires Valheim 1.0.* The old stone's patience is yours. On activation your skin turns to stone for **6 seconds**: you take **−75% damage of every kind**, cannot be staggered, and move at −60%. When the shell breaks it **shatters** — every hostile within **8 m** takes **80 frost damage** and is hurled away.
+
+Use it the way the Lord does: when you're about to be swarmed, turn to stone, let them wear themselves out on you, and blow them off you when it ends. Duration, radius and damage are all admin-configurable.
