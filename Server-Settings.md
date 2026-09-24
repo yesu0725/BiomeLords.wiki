@@ -28,7 +28,9 @@ Most settings apply immediately. The two recipe settings need a restart, and are
 | `FallerValkyrieExtraRows` | `2` | Featherweight: extra inventory rows while the blessing is active (8 slots each). Set `0` to disable the extra-rows half entirely. |
 | `FimbulHideSnowShedRadius` | `30` | Fimbul Hide: radius in metres within which your building pieces shed snow buildup (Deep North only). `0` turns shedding off; the deep-snow walking immunity stays. |
 
-> Raising `FallerValkyrieExtraRows` above `2` means the chest window's default position no longer clears the extra rows — players should raise `StorageUiOffsetRows` to match, or just drag the chest window down. See [Mod Compatibility](Mod-Compatibility).
+> Raising `FallerValkyrieExtraRows` above `2` means the chest window's default position no longer clears the extra rows — players should raise `StorageUiOffsetRows` to match, or just drag the chest window down. See [Mod Compatibility](Mod-Compatibility). The same applies to players who have bought inventory rows from Haldor in Valheim 1.0: those rows count on top of the default four, so a player with two bought rows and this setting at `2` has a grid four rows taller than vanilla's.
+
+> Lowering `FallerValkyrieExtraRows` while players have items in the extra rows is safe: on their next login the surplus is packed into a cargo crate at their feet rather than lost. Rows players bought from Haldor are never affected by this setting.
 
 > `FallerValkyrieExtraRows` is ignored when Shudnal ExtraSlots or AzuExtendedPlayerInventory is installed — those mods own the inventory grid.
 

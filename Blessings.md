@@ -70,6 +70,10 @@ Her wings bear your burdens, in two ways:
 
 Your extra rows are restored every time you log in. **Switch to a different Blessing** and anything left in them spills into one or more **cargo crates** dropped at your feet — the same crate a broken cart leaves behind — so nothing is ever lost. If you die, your tombstone grows to hold the full expanded inventory.
 
+**Rows bought from Haldor (Valheim 1.0)** are part of your baseline, and Featherweight's rows stack **below** them: with two rows bought you have 4 + 2 bought + 2 Featherweight = 8. Buying a row while blessed just grows the grid by one row — nothing moves and nothing is dropped — and switching Blessings crates only the Featherweight rows, never the ones you paid for. *(Fixed in 0.6.14 — before that the game's own row reset on login dumped the Featherweight rows on the ground, and BiomeLords could shrink a bought inventory back to four rows.)*
+
+> **Empty the extra rows before you uninstall BiomeLords** (or before playing that character on a mod profile that doesn't have it). The extra rows only exist while the mod is loaded: without it, Valheim resizes your inventory back to your normal rows on spawn and **drops whatever was in the Featherweight rows on the ground** at your feet. Nothing is deleted, so you can pick it all back up if you're standing there — but if you don't notice, it despawns like any other dropped loot. Switching Blessings in-game is the safe way to clear the rows, since that packs them into a cargo crate instead.
+
 > Featherweight no longer grants movement speed or fall-damage immunity. Those were removed when it was reworked into a pure hauling blessing.
 
 > If you run **Shudnal ExtraSlots** or **AzuExtendedPlayerInventory**, the extra-rows half is disabled automatically and only the carry-weight half applies. See [Mod Compatibility](Mod-Compatibility).

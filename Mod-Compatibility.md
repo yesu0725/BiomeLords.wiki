@@ -1,6 +1,6 @@
 # Mod Compatibility
 
-BiomeLords touches the player inventory in exactly one place — the **Featherweight** blessing's two extra rows — so that's where it can meet other mods. Everything else (Lords, trophies, blessings, powers, boss scaling) is self-contained.
+BiomeLords touches the player inventory in exactly one place — the **Featherweight** blessing's two extra rows — so that's where it can meet other mods. (Valheim 1.0's own purchasable Haldor rows are handled: they form your baseline and Featherweight stacks below them — see [Blessings](Blessings).) Everything else (Lords, trophies, blessings, powers, boss scaling) is self-contained.
 
 ## Moving the chest window
 
@@ -77,5 +77,13 @@ This is the same behaviour you'd get by setting `FallerValkyrieExtraRows` to `0`
 BiomeLords requires **Jotunn** and **BepInEx 5**.
 
 It's marked `EveryoneMustHaveMod` with **minor** version strictness — every player on a server needs BiomeLords installed, and their major/minor version must match the server's. Patch versions can differ.
+
+**If you join a server that doesn't have BiomeLords, you are turned away at the connect screen.** This is deliberate, and it is safe: you never spawn in, and nothing on your character or on that server's world is touched. Instead of the usual "connection failed" box you get Jötunn's mod-compatibility window, which lists BiomeLords (and Jötunn) under **Additional Mods Loaded** — worded as "was not loaded on the server". The wording is aimed at the other direction, but the meaning for you is simply that this server can't take a BiomeLords client. Either the server admin installs the mod, or you switch to a mod profile without BiomeLords to play there.
+
+The same window appears, naming a version instead, when the server *does* have BiomeLords but a different **major.minor** — 0.6.x and 0.7.x can't mix. Two different 0.6.x builds can connect to each other, though see the version note below for why that's still worth avoiding.
+
+### Valheim 1.0's purchasable inventory rows
+
+Valheim 1.0 lets you buy extra inventory rows from Haldor. Those rows are treated as part of your normal inventory and Featherweight's rows stack **below** them, so the two add up (4 + 2 bought + 2 from the Blessing = 8 rows) and buying a row while blessed doesn't disturb anything you're carrying. **Update to 0.6.14 or later if you have bought rows:** before that release, the game's own row reset dumped the Featherweight rows on the ground every time you logged in or bought a row, and BiomeLords could shrink a bought inventory back to four rows and crate what was in the rows you'd paid for. See [Blessings](Blessings).
 
 Because it uses **only vanilla assets** — every Lord is a scaled, tinted clone of a creature already in the game — it doesn't ship models, textures, or asset bundles, so it can't collide with mods that replace those.
