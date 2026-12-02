@@ -2,6 +2,20 @@
 
 Player-facing summary of what's changed in each release.
 
+## 0.6.16
+
+The Fallen Valkyrie Lord gets a new Blessing.
+
+- **New Blessing — Chooser's Reprieve** (replaces Featherweight). Once every 15 minutes, a blow that would kill you leaves you at **1 HP** instead and wraps you in **Valkyrie's Aegis**, a Staff of Protection barrier (absorbs 200 damage for up to 60 seconds). A *Reprieve spent* icon counts down until it's ready again; logging out, dying or switching blessings doesn't reset it. Works against any damage. See [Blessings](Blessings).
+- **Valkyrie's Sight**, part of the same Blessing: the map reveals land up to **200 m** around you as you travel, instead of 100 m.
+- **Why Featherweight is gone.** Its extra inventory rows did the same job as the rows Valheim 1.0 sells at Haldor, its carry limit overlapped Moder, Megingjord and the Mead of Strength, and the rows kept clashing with inventory mods. BiomeLords no longer touches your inventory, so it now works alongside PackPanel, ComfyQuickSlots, ExtraSlots and AzuExtendedPlayerInventory. See [Mod Compatibility](Mod-Compatibility).
+- **Upgrading from Featherweight.** You keep the Fallen Valkyrie's Blessing and get the new effects. Anything left in its two extra rows is put in a **crate at your feet** the first time you log in on 0.6.16. This happens only once.
+- **Settings:** new `ChoosersReprieveCooldown`, `ChoosersReprieveShieldAbsorb`, `ChoosersReprieveShieldDuration` and `ValkyrieSightRadiusMultiplier`; `FallerValkyrieWeightCap` and `FallerValkyrieExtraRows` removed. `StorageUiOffsetRows` now defaults to `0` (the chest window's vanilla spot); an existing config keeps its value. See [Server Settings](Server-Settings).
+
+## 0.6.15
+
+Maintenance release. No gameplay changes.
+
 ## 0.6.14
 
 Bug fix for Valheim 1.0's purchasable inventory rows.

@@ -24,15 +24,13 @@ Most settings apply immediately. The two recipe settings need a restart, and are
 | `FisherBoonBaitSaveChance` | `0.50` | Fisher's Boon: chance (0–1) that a cast doesn't consume bait. |
 | `HearthMasterMultiplier` | `2.0` | Hearth Master: multiplier on food buff duration. `2.0` = twice as long. |
 | `RefinersTouchChance` | `0.5` | Refiner's Touch: chance (0–1) of a bonus output when a nearby refiner finishes a job. |
-| `FallerValkyrieWeightCap` | `1000` | Featherweight: the raised carry-weight cap. Below this there's no encumbrance penalty at all. |
-| `FallerValkyrieExtraRows` | `2` | Featherweight: extra inventory rows while the blessing is active (8 slots each). Set `0` to disable the extra-rows half entirely. |
+| `ChoosersReprieveCooldown` | `900` | Chooser's Reprieve: seconds between reprieves. `900` = 15 minutes. Saved with each character, so logging out doesn't reset it. |
+| `ChoosersReprieveShieldAbsorb` | `200` | Chooser's Reprieve: damage the Staff of Protection barrier absorbs after a reprieve. Like the staff's own barrier it gains +300 per world level. `0` turns the barrier off. |
+| `ChoosersReprieveShieldDuration` | `60` | Chooser's Reprieve: seconds the barrier lasts if nothing breaks it first. `0` turns the barrier off. |
+| `ValkyrieSightRadiusMultiplier` | `2` | Valkyrie's Sight: multiplier on how far around you the map is revealed as you travel (vanilla 100 m). `1` = vanilla. |
 | `FimbulHideSnowShedRadius` | `30` | Fimbul Hide: radius in metres within which your building pieces shed snow buildup (Deep North only). `0` turns shedding off; the deep-snow walking immunity stays. |
 
-> Raising `FallerValkyrieExtraRows` above `2` means the chest window's default position no longer clears the extra rows — players should raise `StorageUiOffsetRows` to match, or just drag the chest window down. See [Mod Compatibility](Mod-Compatibility). The same applies to players who have bought inventory rows from Haldor in Valheim 1.0: those rows count on top of the default four, so a player with two bought rows and this setting at `2` has a grid four rows taller than vanilla's.
-
-> Lowering `FallerValkyrieExtraRows` while players have items in the extra rows is safe: on their next login the surplus is packed into a cargo crate at their feet rather than lost. Rows players bought from Haldor are never affected by this setting.
-
-> `FallerValkyrieExtraRows` is ignored when Shudnal ExtraSlots or AzuExtendedPlayerInventory is installed — those mods own the inventory grid.
+> `FallerValkyrieWeightCap` and `FallerValkyrieExtraRows` were removed in 0.6.16 along with Featherweight. They're ignored if they're still in your config file.
 
 ## Forsaken Powers
 
@@ -89,7 +87,7 @@ The only section that is **not** admin-only. Each player keeps their own values,
 | Key | Default | What it does |
 |---|---|---|
 | `StorageUiOffsetColumns` | `0` | Horizontal position of the chest/storage window, in inventory cell widths from vanilla. Positive = right. |
-| `StorageUiOffsetRows` | `2` | Vertical position of the chest/storage window, in inventory row heights below vanilla. Positive = down. |
+| `StorageUiOffsetRows` | `0` | Vertical position of the chest/storage window, in inventory row heights below vanilla. Positive = down. (Was `2` up to 0.6.15; an existing config keeps its value.) |
 
 Both are rewritten automatically when a player drags the storage window, so most people will never edit them by hand.
 

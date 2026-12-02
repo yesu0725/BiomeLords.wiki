@@ -1,6 +1,6 @@
 # Mod Compatibility
 
-BiomeLords touches the player inventory in exactly one place — the **Featherweight** blessing's two extra rows — so that's where it can meet other mods. (Valheim 1.0's own purchasable Haldor rows are handled: they form your baseline and Featherweight stacks below them — see [Blessings](Blessings).) Everything else (Lords, trophies, blessings, powers, boss scaling) is self-contained.
+As of **0.6.16** BiomeLords doesn't touch the player inventory grid at all, so inventory mods and Valheim 1.0's purchasable Haldor rows work exactly as they would without it. The one window it does move is the chest window, below. Everything else (Lords, trophies, blessings, powers, boss scaling) is self-contained.
 
 ## Moving the chest window
 
@@ -10,14 +10,14 @@ Click and hold anywhere on the storage window that **isn't an item slot** — th
 
 Let go and the position is saved. It's remembered when you reopen the chest, and across logging out and back in.
 
-By default the storage window sits **two rows lower than vanilla**, which leaves room for Featherweight's two extra inventory rows. If you've raised the extra-row count, drag the window further down (or edit the setting below).
+By default the storage window sits where vanilla puts it. *(Up to 0.6.15 the default was two rows lower, to make room for the old Featherweight rows. An existing config keeps whatever value it already has, so set `StorageUiOffsetRows` to `0` or drag the window if you'd like it back up.)*
 
 Two settings control this, under the `UI` section of the config. They're **local to you** — a server never overwrites them, and every player on a server keeps their own window position.
 
 | Setting | Default | What it does |
 |---|---|---|
 | `StorageUiOffsetColumns` | `0` | Horizontal position, in inventory cell widths from the vanilla spot. Positive = right. |
-| `StorageUiOffsetRows` | `2` | Vertical position, in inventory row heights below the vanilla spot. Positive = down. |
+| `StorageUiOffsetRows` | `0` | Vertical position, in inventory row heights below the vanilla spot. Positive = down. |
 
 Both are measured in inventory cells rather than pixels, so a given setting looks the same at any UI scale or resolution. Setting both to `0` puts the window exactly where vanilla puts it. Edits made in a config manager apply immediately, without reopening the chest.
 
@@ -43,34 +43,11 @@ BiomeLords **0.6.12 or newer requires Jotunn 2.30.1 or newer** — Jotunn 2.30 i
 
 If you're still on Jotunn 2.29.x with Valheim 1.0, you'll see `No suitable constructor for Terminal.ConsoleCommand found` a few times at startup and BiomeLords' admin commands (`biomelords_intrinsic`, `biomelords_tame_time` and friends) won't exist. That's a Jotunn limitation affecting every mod that uses it — nothing else in BiomeLords is affected — and updating Jotunn fixes it.
 
-## ComfyQuickSlots — fully compatible
+## Inventory mods — PackPanel, ComfyQuickSlots, ExtraSlots, AzuExtendedPlayerInventory
 
-[ComfyQuickSlots](https://github.com/ComfyMods/ComfyQuickSlots) adds one fixed row to the player inventory for armor and quickslots. BiomeLords recognises that row, treats it as part of your baseline, and stacks Featherweight's extra rows **above** it.
+All fully compatible as of **0.6.16**. Up to 0.6.15 the Fallen Valkyrie Lord's Featherweight blessing added two rows to your inventory, and each of these mods needed special handling to stop the two from fighting over the grid. Featherweight has been replaced by **Chooser's Reprieve** (see [Blessings](Blessings)), and BiomeLords no longer adds, resizes or fills any inventory rows, so these mods own your inventory outright.
 
-Everything works normally:
-
-- No crash when opening the inventory.
-- Your equipped armor is never swept into a crate when you switch blessings.
-- Featherweight items in the extra rows survive logging out and back in.
-- The inventory backdrop stretches to cover the ComfyQuickSlots row **and** your Featherweight rows.
-- Auto-pickup, manual pickup and crafting output all fill the Featherweight rows. *(Fixed in 0.6.7 — before that, ComfyQuickSlots' own slot-finder stopped at its own row and everything but hand-dragging reported "inventory full".)*
-
-If you install both, make sure ComfyQuickSlots loads first. BiomeLords declares this automatically, so in practice you don't need to do anything.
-
-## Shudnal ExtraSlots / AzuExtendedPlayerInventory — partially disabled by design
-
-[Shudnal ExtraSlots](https://thunderstore.io/c/valheim/p/Shudnal/ExtraSlots/) and AzuExtendedPlayerInventory both grow the player inventory themselves and manage those rows their own way. Two mods fighting over the same grid ends badly — stretched panels, empty space below your slots, and items being swept into crates that shouldn't be.
-
-So when BiomeLords detects either mod, it **stops adding Featherweight's extra rows entirely** and leaves the inventory window completely alone.
-
-The Featherweight blessing still works — you just get the carry-weight half:
-
-| | With ExtraSlots / Azu | Without |
-|---|---|---|
-| Raised carry limit, no penalty | ✅ Yes | ✅ Yes |
-| Two extra inventory rows | ❌ Disabled | ✅ Yes |
-
-This is the same behaviour you'd get by setting `FallerValkyrieExtraRows` to `0`. The other mod's rows are yours to use as normal, and nothing of yours gets crated.
+If you were blessed with Featherweight, the first login on 0.6.16 puts anything left in its extra rows into a cargo crate at your feet. With **PackPanel** installed, PackPanel places those items itself instead.
 
 ## Everything else
 
@@ -84,6 +61,6 @@ The same window appears, naming a version instead, when the server *does* have B
 
 ### Valheim 1.0's purchasable inventory rows
 
-Valheim 1.0 lets you buy extra inventory rows from Haldor. Those rows are treated as part of your normal inventory and Featherweight's rows stack **below** them, so the two add up (4 + 2 bought + 2 from the Blessing = 8 rows) and buying a row while blessed doesn't disturb anything you're carrying. **Update to 0.6.14 or later if you have bought rows:** before that release, the game's own row reset dumped the Featherweight rows on the ground every time you logged in or bought a row, and BiomeLords could shrink a bought inventory back to four rows and crate what was in the rows you'd paid for. See [Blessings](Blessings).
+Rows you buy from Haldor work exactly as in vanilla. BiomeLords doesn't add or remove inventory rows as of 0.6.16.
 
 Because it uses **only vanilla assets** — every Lord is a scaled, tinted clone of a creature already in the game — it doesn't ship models, textures, or asset bundles, so it can't collide with mods that replace those.

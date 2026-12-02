@@ -62,23 +62,13 @@ Food buffs you eat last **twice as long**. Stacks with vanilla cooking-quality b
 ### Refiner's Touch — Seeker Lord
 A Smelter, Blast Furnace, Spinning Wheel, or Eitr Refinery within **30 m** of you has a **50%** chance to drop a bonus copy of its **finished product** when a job completes — an extra Copper, Linen Thread, or Eitr, not the raw ore you fed in.
 
-### Featherweight — Fallen Valkyrie Lord
-Her wings bear your burdens, in two ways:
+### Chooser's Reprieve — Fallen Valkyrie Lord
+The Valkyrie chooses who falls, and she has chosen you. Two effects:
 
-- **A far higher carry limit with no penalty.** Below **1000 weight** you suffer nothing at all — you walk, run, dodge, auto-pickup, and regenerate stamina exactly as if unburdened, with no encumbered animation. Only at the cap does the normal encumbered state kick in. The weight readout in your inventory still shows your **base** capacity (e.g. 300, or 450 with Megingjord), not the raised cap.
-- **Two extra inventory rows** (16 extra slots). They behave exactly like your normal rows — auto-pickup, manual pickup, crafting output and a container's "take all" will all fill them once your base slots are full. They use the same slot art as the rest of your grid, and the inventory window stretches to frame them.
+- **Chooser's Reprieve.** A blow that would kill you leaves you at **1 HP** instead and wraps you in **Valkyrie's Aegis**, a Staff of Protection barrier shown on your HUD with the Fallen Valkyrie trophy icon: it absorbs **200 damage** (more on higher world levels, like the staff's) for up to **60 seconds**, so the rest of that attack can't finish you. Unlike the staff's barrier it also soaks up burning and poison ticks, and breaking it doesn't train Blood Magic. Then the reprieve recharges for **15 minutes**, shown as a *Reprieve spent* icon with a countdown. The countdown is saved with your character, so logging out, dying or switching to another blessing and back doesn't reset it. It works against any damage: monsters, arrows, falls, burning and poison.
+- **Valkyrie's Sight.** As you travel, the map reveals land up to **200 m** around you instead of the usual 100 m, so exploring fills in the map twice as wide.
 
-Your extra rows are restored every time you log in. **Switch to a different Blessing** and anything left in them spills into one or more **cargo crates** dropped at your feet — the same crate a broken cart leaves behind — so nothing is ever lost. If you die, your tombstone grows to hold the full expanded inventory.
-
-**Rows bought from Haldor (Valheim 1.0)** are part of your baseline, and Featherweight's rows stack **below** them: with two rows bought you have 4 + 2 bought + 2 Featherweight = 8. Buying a row while blessed just grows the grid by one row — nothing moves and nothing is dropped — and switching Blessings crates only the Featherweight rows, never the ones you paid for. *(Fixed in 0.6.14 — before that the game's own row reset on login dumped the Featherweight rows on the ground, and BiomeLords could shrink a bought inventory back to four rows.)*
-
-> **Empty the extra rows before you uninstall BiomeLords** (or before playing that character on a mod profile that doesn't have it). The extra rows only exist while the mod is loaded: without it, Valheim resizes your inventory back to your normal rows on spawn and **drops whatever was in the Featherweight rows on the ground** at your feet. Nothing is deleted, so you can pick it all back up if you're standing there — but if you don't notice, it despawns like any other dropped loot. Switching Blessings in-game is the safe way to clear the rows, since that packs them into a cargo crate instead.
-
-> Featherweight no longer grants movement speed or fall-damage immunity. Those were removed when it was reworked into a pure hauling blessing.
-
-> If you run **Shudnal ExtraSlots** or **AzuExtendedPlayerInventory**, the extra-rows half is disabled automatically and only the carry-weight half applies. See [Mod Compatibility](Mod-Compatibility).
-
-> **ComfyQuickSlots users:** update to **0.6.7 or later**. Before that, ComfyQuickSlots' own slot-finding only looked at the first five rows, so the Featherweight rows appeared and took hand-dragged items but auto-pickup, manual pickup and crafting output still said "inventory full". Featherweight's rows stack above the ComfyQuickSlots armor/quickslot row and now fill normally.
+> **Replaced Featherweight in 0.6.16.** Featherweight gave a 1,000 carry limit and two extra inventory rows. Valheim 1.0 now sells extra rows at Haldor, and Moder, Megingjord and the Mead of Strength already raise your carry limit, so it was replaced with something the game doesn't already offer. If you had Featherweight, you keep the Fallen Valkyrie's Blessing and get the new effects. Anything you'd left in the extra rows is put in a **cargo crate at your feet** the first time you log in on 0.6.16; nothing is dropped loose on the ground.
 
 ### Fimbul Hide — Gammeltroll Lord
 *Requires Valheim 1.0.* The old troll's hide settles over your shoulders, in two ways:
